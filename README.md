@@ -1,4 +1,4 @@
-# ghostknow myTV SUPER ATV patches for Morphe
+# myTV SUPER ATV patches for Morphe
 
 Unofficial patch bundle for the **myTV SUPER Android TV** (`com.tvb.mytvsuper.atv`) app,
 built on the [Morphe](https://morphe.software) patcher. Not affiliated with Morphe or with TVB.
